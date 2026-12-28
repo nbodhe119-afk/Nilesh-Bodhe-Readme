@@ -21,7 +21,7 @@ I'm a B.Tech Computer Science and Engineering student passionate about Data Scie
 
 ## Connect With Me
 
-- *GitHub:* [nileshbodhe-afk]([https://github.com/nbodhe119-afk])
+- *GitHub:* [nileshbodhe-afk](https://github.com/nbodhe119-afk)
 - *LinkedIn:* [Nilesh Bodhe](www.linkedin.com/in/nilesh-bodhe-5262b0396)
 
 ---
